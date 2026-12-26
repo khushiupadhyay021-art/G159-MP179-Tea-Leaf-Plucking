@@ -2,9 +2,6 @@
 
 ### An End-to-End Machine Learning Operations (MLOps) Pipeline
 
-\<p align="center">   \*\*Predicting Daily Tea Leaf Plucking Productivity Using Machine Learning and MLOps\*\* \</p>
-
-\<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3.12-blue?logo=python](https://img.shields.io/badge/Python-3.12-blue?logo=python))   ![MLflow]\([https://img.shields.io/badge/MLflow-Experiment%20Tracking-blue?logo=mlflow](https://img.shields.io/badge/MLflow-Experiment%20Tracking-blue?logo=mlflow))   ![DVC]\([https://img.shields.io/badge/DVC-Data%20Versioning-purple](https://img.shields.io/badge/DVC-Data%20Versioning-purple))   ![FastAPI]\([https://img.shields.io/badge/FastAPI-REST%20API-green?logo=fastapi](https://img.shields.io/badge/FastAPI-REST%20API-green?logo=fastapi))   ![Docker]\([https://img.shields.io/badge/Docker-Containerization-blue?logo=docker](https://img.shields.io/badge/Docker-Containerization-blue?logo=docker))   ![Kubernetes]\([https://img.shields.io/badge/Kubernetes-Deployment-blue?logo=kubernetes](https://img.shields.io/badge/Kubernetes-Deployment-blue?logo=kubernetes)) \</p>
 
 ---
 
@@ -177,19 +174,3 @@ Potential improvements include:
 - Expanding model monitoring and performance alerts.
 - Implementing more advanced model retraining strategies.
 
-## 👩‍💻 10. Project Information
-
-**Project:** Tea Leaf Plucking Productivity Prediction
-**Group ID:** G159
-**Problem ID:** MP179
-**Domain:** Machine Learning | MLOps | Agricultural Technology
-**Institution:** Bennett University
-**Course:** MLOps
-
-**Collaborative Project:** Developed as a group project, with contributions to the machine learning and MLOps workflow.
-
----
-
-\<p align="center">
-&#x20; 🍃 \*\*Turning Machine Learning Models into Deployable, Reproducible and Maintainable Systems.\*\*
-\</p>
