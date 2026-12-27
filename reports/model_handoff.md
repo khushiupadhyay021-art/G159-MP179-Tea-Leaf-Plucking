@@ -1,9 +1,5 @@
 # MP179 - Model Handoff Documentation
 
-**Owner:** Amna Khan
-**Group ID:** G159
-**Problem ID:** MP179
-
 ## 1. Initial Model Details
 
 - Model: Linear Regression
